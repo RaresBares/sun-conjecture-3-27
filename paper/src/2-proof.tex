@@ -1,0 +1,76 @@
+\section{Proof of Theorem~\ref{thm:main}}
+\label{sec:proof}
+
+\subsection{Non-Integer Exponents}
+
+We first show that only integer exponents matter.
+
+\begin{lem}\label{lem:irrational}
+Let $e$ be a positive rational number that is not an integer. Then $3\cdot 2^{e}+1$ is not an integer.
+\end{lem}
+
+\begin{proof}
+Write $e=a/b$ with coprime positive integers $a$ and $b$; then $b\ge 2$. Assume that $N=3\cdot 2^{a/b}+1$ is an integer. Then $r=(N-1)/3$ is a positive rational number with $r^b=2^a$. Let $v$ be the exponent of the prime $2$ in the prime factorization of $r$; this is an integer, possibly negative. Comparing the exponents of $2$ on both sides of $r^b=2^a$ gives $bv=a$. Hence $b$ divides $a$. This contradicts the fact that $a$ and $b$ are coprime and $b\ge 2$.
+\end{proof}
+
+\subsection{The Set of Exponents}
+
+From now on, let $n=\nstar$, and write $e(k)=e_n(k)$ for the exponent defined in~\eqref{eq:exponent}. We computed $\varphi(j)$ for all $j\in\{1,\dots,n-1\}$ and evaluated $e(k)$ for all $k\in\{1,\dots,n-1\}$. The results are summarized in Table~\ref{tab:counts}. Let
+\[
+E=\{e(k): 1\le k\le n-1,\ e(k)\in\Z\}
+\]
+be the set of all integer exponents. This set has $17161$ elements; its smallest element is $1743$ and its largest element is $31086$.
+
+By Lemma~\ref{lem:irrational}, a pair $(k,n-k)$ with $e(k)\notin\Z$ is not a representation of $n$. Therefore, Theorem~\ref{thm:main} follows if we show that the number
+\[
+N_e=3\cdot 2^{e}+1
+\]
+is composite for every $e\in E$.
+
+\begin{table}[t]
+\caption{Summary of the computation for $n=\nstar$.}
+\label{tab:counts}
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+Quantity & Value\\
+\midrule
+Number of pairs $(k,n-k)$ & $62190$\\
+\quad pairs with non-integer exponent $e(k)$ & $15212$\\
+\quad pairs with integer exponent $e(k)$ & $46978$\\
+\midrule
+Number of distinct integer exponents, $\abs{E}$ & $17161$\\
+\quad smallest exponent, $\min E$ & $1743$\\
+\quad largest exponent, $\max E$ & $31086$\\
+\midrule
+Exponents $e\in E$ with $N_e$ composite by Step~1 & $15105$\\
+Exponents $e\in E$ with $N_e$ composite by Step~2 & $2056$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{All Numbers \texorpdfstring{$N_e$}{N\_e} Are Composite}
+
+We prove that $N_e$ is composite for every $e\in E$ in two steps.
+
+\emph{Step 1 (small prime factors).} For $15105$ of the exponents $e\in E$, the number $N_e$ is divisible by a prime $p<10^6$. Since $N_e>2^{1743}>10^6$, such a number $N_e$ is composite. In the computation, we compute the greatest common divisor $g$ of $N_e$ and the product of all primes below $10^6$, and we check that $1<g<N_e$ and that $g$ divides $N_e$.
+
+\emph{Step 2 (Fermat test).} For each of the remaining $2056$ exponents, we computed
+\[
+3^{N_e-1}\bmod N_e
+\]
+and found a result different from $1$. By Fermat's little theorem, every prime $N>3$ satisfies $3^{N-1}\equiv 1\pmod N$. Hence $N_e$ is composite for these exponents as well.
+
+Both steps use exact integer arithmetic. We stress that no probabilistic argument is involved: a prime factor and a failed Fermat test are both rigorous proofs that a number is composite~\cite{crandall05}. This completes the proof of Theorem~\ref{thm:main}.
+
+\subsection{Independent Checks}
+
+To exclude programming errors, we repeated the whole computation with two further programs.
+
+The second program uses a different method to compute the totient function, a different library for large integers, and a different method to find small prime factors. It produced the same set $E$ and the same split into $15105$ and $2056$ exponents. For the $2056$ exponents without a prime factor below $10^6$, it verified that
+\[
+a^{(N_e-1)/2}\not\equiv\pm 1\pmod{N_e}
+\]
+for $a=5$ or $a=15$. For a prime $N$ that does not divide $a$, Euler's criterion gives $a^{(N-1)/2}\equiv\pm 1\pmod N$. Hence this test proves again that $N_e$ is composite.
+
+The third program uses only the Python standard library. It confirmed the numbers in Table~\ref{tab:counts} and proved that the $2056$ remaining numbers are composite with a Fermat test to the base $7$.

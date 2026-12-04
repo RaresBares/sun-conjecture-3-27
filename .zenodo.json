@@ -1,0 +1,29 @@
+{
+  "title": "A Counterexample to a Conjecture of Z.-W. Sun on Primes of the Form 3*2^(phi(k)/2+phi(m)/8)+1",
+  "description": "<p>Let phi denote Euler's totient function. Z.-W. Sun conjectured that every integer n > 25 can be written as n = k + m with positive integers k and m such that 3*2^(phi(k)/2+phi(m)/8)+1 is a prime number. He verified this for all n <= 50000. We show that the conjecture is false: the integer n = 62191 has no such representation. The proof is a finite computation. Only 17161 different integer exponents can occur for n = 62191, and for each of them we give a rigorous certificate that the corresponding number is composite. We also show that 62191 is the smallest counterexample. All results were confirmed by independent programs, which are publicly available.</p><p>This record contains the paper (paper.pdf), its LaTeX source, and all verification programs and data.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Sahleanu, Rares",
+      "affiliation": "ETH Zurich"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "Euler's totient function",
+    "primes of special form",
+    "Proth numbers",
+    "additive representation",
+    "counterexample",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.1211.1588",
+      "relation": "references"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+\section{Remarks}
+\label{sec:remarks}
+
+\begin{rem}[Consistency with known primes]\label{rem:consistency}
+According to~\cite{oeisA002253}, the exponents $e$ in the range $1743\le e\le 31086$ for which $3\cdot 2^e+1$ is prime are $2208$, $2816$, $3168$, $3189$, $3912$, and $20909$. None of these six integers belongs to the set $E$. This agrees with Theorem~\ref{thm:main}. The proof of Theorem~\ref{thm:main} does not use this list.
+\end{rem}
+
+\begin{rem}[Why counterexamples are to be expected]\label{rem:heuristic}
+Primes of the form $3\cdot 2^e+1$ are rare. A standard heuristic predicts that the number of exponents $e\le x$ for which $3\cdot 2^e+1$ is prime grows only like a constant multiple of $\log x$. For $n=\nstar$, all integer exponents lie between $1743$ and $31086$, and the set $E$ contains only about $58\%$ of the integers in this range. A range of this kind contains only a few prime exponents on average, and each of them can be missed by $E$. It is therefore plausible that Conjecture~\ref{conj:sun} fails for infinitely many $n$. We do not prove this.
+\end{rem}
+
+\begin{rem}[Further candidates]\label{rem:further}
+The search of Section~\ref{sec:minimality}, extended with the exponent $34350$ from~\cite{oeisA002253}, finds no representation for
+\[
+n=66793,\ 67493,\ 68297,\ 68671,\ 69941.
+\]
+These are the only such integers $n$ with $\nstar<n\le 70\,000$. They are counterexamples if the list in~\cite{oeisA002253} contains all exponents $e\le 35\,000$ for which $3\cdot 2^e+1$ is prime. We have not verified these further cases rigorously. The same search finds no representation for $n=25$, which is consistent with the bound $n>25$ in Conjecture~\ref{conj:sun}.
+\end{rem}
+
+\begin{rem}[Scope]\label{rem:scope}
+We make no claim about the second assertion of Conjecture~3.27(ii) in~\cite{sun17}, which concerns the numbers $3\cdot 2^{\varphi(k)/2+\varphi(m)/12}-1$, or about the other parts of Conjecture~3.27.
+\end{rem}
+
+\begin{rem}[Reproducibility]\label{rem:repro}
+All programs and the certificates for the $17161$ exponents are available at \url{\repourl}. The first two verification programs for Theorem~\ref{thm:main} each run in about fifteen minutes on two processor cores. The third program needs no additional software and runs in about thirteen minutes on eight processor cores. The program for Proposition~\ref{prop:minimal} runs in a few minutes.
+\end{rem}

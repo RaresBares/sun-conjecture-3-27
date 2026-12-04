@@ -1,0 +1,47 @@
+# Citation metadata (Citation File Format, https://citation-file-format.github.io/).
+# GitHub shows a "Cite this repository" button based on this file.
+# After the first Zenodo release, add the DOI in the two places marked below.
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper given under 'preferred-citation'."
+title: "A Counterexample to a Conjecture of Z.-W. Sun on Primes of the Form 3*2^(phi(k)/2+phi(m)/8)+1"
+abstract: >-
+  Let phi denote Euler's totient function. Z.-W. Sun conjectured that every integer n > 25 can be
+  written as n = k + m with positive integers k and m such that 3*2^(phi(k)/2+phi(m)/8)+1 is a
+  prime number. He verified this for all n <= 50000. We show that the conjecture is false: the
+  integer n = 62191 has no such representation. The proof is a finite computation. Only 17161
+  different integer exponents can occur for n = 62191, and for each of them we give a rigorous
+  certificate that the corresponding number is composite. We also show that 62191 is the smallest
+  counterexample. All results were confirmed by independent programs, which are publicly
+  available.
+authors:
+  - family-names: Sahleanu
+    given-names: Rares
+    email: rsahleanu@ethz.ch
+    affiliation: "ETH Zurich"
+keywords:
+  - "Euler's totient function"
+  - "primes of special form"
+  - "Proth numbers"
+  - "additive representation"
+  - "counterexample"
+  - "number theory"
+license:
+  - CC-BY-4.0
+  - MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/RaresBares/sun-conjecture-3-27"
+# doi: 10.5281/zenodo.XXXXXXX
+preferred-citation:
+  type: generic
+  title: "A Counterexample to a Conjecture of Z.-W. Sun on Primes of the Form 3*2^(phi(k)/2+phi(m)/8)+1"
+  authors:
+    - family-names: Sahleanu
+      given-names: Rares
+      email: rsahleanu@ethz.ch
+      affiliation: "ETH Zurich"
+  year: 2026
+  month: 12
+  notes: "Preprint with verification programs and data"
+  url: "https://github.com/RaresBares/sun-conjecture-3-27"
+  # doi: 10.5281/zenodo.XXXXXXX

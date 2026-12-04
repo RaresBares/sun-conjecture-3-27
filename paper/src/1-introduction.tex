@@ -1,0 +1,42 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Let $\Zp=\{1,2,3,\dots\}$ denote the set of positive integers. For $n\in\Zp$, Euler's totient function $\varphi(n)$ is the number of integers in $\{1,\dots,n\}$ that are coprime to $n$.
+
+Sun~\cite{sun17} posed one hundred conjectures on representations of integers that involve primes. Many of them have the following shape: every sufficiently large integer $n$ can be written as a sum $n=k+m$ of two positive integers such that a certain expression in $k$ and $m$ is a prime number. In this note, we study one of these conjectures.
+
+\subsection{Problem Statement}
+
+The first assertion of Conjecture~3.27(ii) in~\cite{sun17}, dated 2013-12-26, is the following statement.
+
+\begin{conj}[Sun~\cite{sun17}]\label{conj:sun}
+Every integer $n>25$ can be written as $n=k+m$ with $k,m\in\Zp$ such that
+\begin{equation}\label{eq:form}
+3\cdot 2^{\varphi(k)/2+\varphi(m)/8}+1
+\end{equation}
+is a prime number.
+\end{conj}
+
+To make the problem precise, we fix an integer $n$. For every $k\in\{1,\dots,n-1\}$, we set $m=n-k$ and define the \emph{exponent}
+\begin{equation}\label{eq:exponent}
+e_n(k)=\frac{\varphi(k)}{2}+\frac{\varphi(n-k)}{8}=\frac{4\varphi(k)+\varphi(n-k)}{8}.
+\end{equation}
+The exponent $e_n(k)$ is a positive rational number, but it is not always an integer. If $e_n(k)$ is not an integer, then the number~\eqref{eq:form} is not an integer either (see Lemma~\ref{lem:irrational}) and therefore cannot be prime. We call the pair $(k,m)$ a \emph{representation} of $n$ if $e_n(k)$ is an integer and $3\cdot 2^{e_n(k)}+1$ is a prime number.
+
+With this terminology, Conjecture~\ref{conj:sun} says that every integer $n>25$ has at least one representation. The problem studied in this note is whether there is an integer $n>25$ without any representation. To disprove the conjecture for a given $n$, one has to show that none of the $n-1$ pairs $(k,n-k)$ is a representation.
+
+According to the remark that follows the conjecture in~\cite{sun17}, the conjecture was verified for all $n$ up to $50\,000$. The conjecture is also recorded in the comments of the entry A234451 of the On-Line Encyclopedia of Integer Sequences (OEIS)~\cite{oeisA234451}.
+
+\subsection{Contribution}
+
+We show that Conjecture~\ref{conj:sun} is false, and we determine the smallest counterexample.
+
+\begin{thm}\label{thm:main}
+The integer $n=\nstar$ has no representation. That is, there is no pair $(k,m)\in\Zp\times\Zp$ with $k+m=\nstar$ for which the number~\eqref{eq:form} is prime. Hence Conjecture~\ref{conj:sun} is false.
+\end{thm}
+
+\begin{prop}\label{prop:minimal}
+Every integer $n$ with $25<n<\nstar$ has a representation. Hence $\nstar$ is the smallest counterexample to Conjecture~\ref{conj:sun}.
+\end{prop}
+
+We prove Theorem~\ref{thm:main} in Section~\ref{sec:proof} and Proposition~\ref{prop:minimal} in Section~\ref{sec:minimality}. Section~\ref{sec:remarks} contains further remarks.
