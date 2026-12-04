@@ -2,9 +2,7 @@
 
 **Author:** Rares Sahleanu, ETH Zurich (<rsahleanu@ethz.ch>)
 
-<!-- After the first Zenodo release, replace XXXXXXX by the Zenodo record number and remove these comment marks:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24832039.svg)](https://doi.org/10.5281/zenodo.24832039)
 
 This repository contains a short paper, its LaTeX source, and all programs and data needed to check the result.
 
@@ -89,7 +87,8 @@ make
 
 ## How to cite
 
-Please cite the paper. After the first release on Zenodo, a DOI is available; until then, cite the repository URL.
+Please cite the paper. It is archived on Zenodo. The DOI [10.5281/zenodo.24832039](https://doi.org/10.5281/zenodo.24832039)
+always points to the latest version; version 1.0.0 has the DOI [10.5281/zenodo.24832040](https://doi.org/10.5281/zenodo.24832040).
 
 ```bibtex
 @misc{sahleanu2026sun,
@@ -97,8 +96,8 @@ Please cite the paper. After the first release on Zenodo, a DOI is available; un
   title     = {A Counterexample to a Conjecture of {Z.-W. Sun} on Primes of the Form {$3\cdot 2^{\varphi(k)/2+\varphi(m)/8}+1$}},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.24832039},
+  url       = {https://doi.org/10.5281/zenodo.24832039}
 }
 ```
 
